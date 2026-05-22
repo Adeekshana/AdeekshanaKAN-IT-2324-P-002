@@ -1,1 +1,3 @@
-# AdeekshanaKAN-IT-2324-P-002
+My Name: Adeekshana Lakshan
+Course: HNDIT
+This is my GitHub lab work
